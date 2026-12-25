@@ -1,0 +1,7 @@
+data
+test.ipynb
+plots
+logs
+model/__pycache__
+.vscode/
+weights/
